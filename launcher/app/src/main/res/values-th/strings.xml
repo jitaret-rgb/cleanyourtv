@@ -19,6 +19,8 @@
     <string name="festival_dussehra_greeting">สุขสันต์วันดุเชรา</string>
     <string name="festival_diwali_greeting">สุขสันต์วันดิวาลี</string>
     <string name="festival_halloween_greeting">สุขสันต์วันฮาโลวีน</string>
+    <string name="festival_christmas_greeting">สุขสันต์วันคริสต์มาส</string>
+    <string name="festival_new_year_greeting">สวัสดีปีใหม่</string>
     <string name="ethernet">อีเทอร์เน็ต</string>
     <string name="offline">ออฟไลน์</string>
     <string name="not_available">ทีวีเครื่องนี้ไม่รองรับ</string>
